@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.2](https://github.com/flying-sheep/rust-rst/compare/rst_parser-v0.5.1...rst_parser-v0.5.2) - 2026-12-29
+
+### Fixed
+
+- *(parser)* convert generic admonitions with a title and body ([#92](https://github.com/flying-sheep/rust-rst/pull/92))
+- accept directives and options case-insensitively ([#93](https://github.com/flying-sheep/rust-rst/pull/93))
+
+### Other
+
+- update deps ([#88](https://github.com/flying-sheep/rust-rst/pull/88))
+
 ## [0.5.1](https://github.com/flying-sheep/rust-rst/compare/rst_parser-v0.5.0...rst_parser-v0.5.1) - 2026-12-23
 
 ### Fixed
